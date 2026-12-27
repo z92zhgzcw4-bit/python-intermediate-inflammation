@@ -2,7 +2,7 @@
 .vscode/
 .idea/
 
-# Intermediate Coverage file
+# Intermediate Coverage filegit
 .coverage
 
 # Output files
@@ -12,3 +12,7 @@
 *.pyc
 *.egg-info
 .pytest_cache
+
+# Virtual environments
+venv/
+.venv/
